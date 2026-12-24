@@ -1,0 +1,33 @@
+ATLAS 23/12/2026 — Tarefa C Android WebView BipNota
+PROVA DE BLOQUEIO DE TOOLCHAIN — NÃO COMPILADO / NÃO PROVADO
+Sem publicar, sem gastar, sem instalar nada pesado, sem baixar SDK.
+
+Comandos executados nesta sessão (2026-12-23):
+  command -v java/javac/gradle/adb/sdkmanager/kotlin/kotlinc/node/python3
+  java -version; javac -version; gradle --version; adb version; sdkmanager --version
+  node --version; python3 --version
+  echo $ANDROID_HOME / $ANDROID_SDK_ROOT / $JAVA_HOME
+  ls -ld ~/Android /opt/android* /usr/lib/android-sdk
+
+Resultado literal:
+  java: AUSENTE (command not found, exit 127)
+  javac: AUSENTE (127)
+  gradle: AUSENTE (127)
+  adb: AUSENTE (127)
+  sdkmanager: AUSENTE (127)
+  kotlin/kotlinc: AUSENTE
+  node: /usr/bin/node v24.22.1
+  python3: /usr/bin/python3 Python 3.12.3
+  ANDROID_HOME=<vazio>  ANDROID_SDK_ROOT=<vazio>  JAVA_HOME=<vazio>
+  ~/Android, /opt/android*, /usr/lib/android-sdk: inexistentes
+
+Conclusão: IMPOSSÍVEL compilar APK/AAB, rodar Gradle, adb install ou testar em device/emulador neste ambiente.
+
+O que seria necessário instalar (NÃO instalado, custo NÃO INFORMADO, sem gasto autorizado):
+  1) JDK 17 (ex.: OpenJDK 17) — custo: NÃO INFORMADO (licença/origem a confirmar)
+  2) Android SDK Command-line Tools (sdkmanager) — download oficial Google, custo NÃO INFORMADO
+  3) Via sdkmanager: platform-tools (adb), platforms;android-34 (ou 35), build-tools;34.0.0
+  4) Gradle via wrapper do projeto (gradle-wrapper) — requer JDK+rede; wrapper NÃO gerado aqui
+  5) (Opcional) Android Studio / emulador — pesado, NÃO autorizado nesta tarefa
+  6) Device físico Samsung p/ prova real (Turnstile/WebView) — já existe c/ Kleber, não usado aqui
+Nenhum download/instalação foi feito. Qualquer instalação exige OK expresso do Kleber.

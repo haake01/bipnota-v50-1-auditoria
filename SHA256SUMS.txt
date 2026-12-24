@@ -1,0 +1,4 @@
+8ef17bc51423271becbafe55ec4326c5944d6cb347610cda10b5f170f5292b3c  BipNota-v50.1-SC-debug.apk
+12fb10f78fda388a5ea177bf141f35ba5a35ef2d76508a7f3db97b8f67613f44  pwa/app/app.js
+f69b1146dfc729c563d171b3ec803c567db1fd695a88f3ffaf6ae1ebda7e04fc  pwa/app/build-config.js
+a5cb318755891f2b187d4e4378558a0452bdc89a7bd95520b9d844a6c91a7ae1  pwa/app/consulta-sefaz.php

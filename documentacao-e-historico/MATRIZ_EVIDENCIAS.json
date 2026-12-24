@@ -1,0 +1,14 @@
+{
+  "A_apk_entregue": "SIM",
+  "B_sha256_conferido": "SIM",
+  "C_assinatura_verificada": "SIM",
+  "D_instalacao_paralela": "NAO_PARCIAL",
+  "E_producao_protegida": "NAO",
+  "F_codigo_correspondente": "SIM_RESSALVA_V45_INTERNA",
+  "G_testes_locais": "PARCIAL_JS21_STATIC33_JAVA26_LOG",
+  "H_sefaz_sc": "NAO_PROVADO",
+  "samsung": "NAO_EXECUTADO",
+  "publicacao": "NAO_PUBLICADO",
+  "mvp_venda": "NAO_APROVADO",
+  "apk_sha256": "bf355ee9153288cbd68a8d7488b8cff0be62f808c45e71d5a0e24a97f85e8b32"
+}

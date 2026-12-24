@@ -1,0 +1,41 @@
+{
+  "projeto": "BIPNOTA",
+  "atualizado": "2026-12-23",
+  "arquivos": [
+    {
+      "arquivo": "BipNota-v44-atlas-local-debug.apk",
+      "bytes": 230761,
+      "sha256": "bf355ee9153288cbd68a8d7488b8cff0be62f808c45e71d5a0e24a97f85e8b32"
+    },
+    {
+      "arquivo": "MUSE - BipNota - Pacote Completo ATLAS Fase1 - 2026-12-23.zip",
+      "bytes": 1370132,
+      "sha256": "e98da32a2d9feb513c7251f63c54f83ec87b26cb2a091edf6b40ed35d850ddb7"
+    },
+    {
+      "arquivo": "MUSE - BipNota - Pacote Validacao APK v44 - 2026-12-23.zip",
+      "bytes": 700151,
+      "sha256": "dcf85aedcd2ef5ed51f0ef90f4531371d81f40faba3d16e80765a188088a91fe"
+    },
+    {
+      "arquivo": "ESTADO_ATUAL.md",
+      "bytes": 1427,
+      "sha256": "bcb2134a741e077bd334ebb527769f4a409c5c620612e7d8a84a477a57e1efcf"
+    },
+    {
+      "arquivo": "HISTORICO_EXECUCAO.md",
+      "bytes": 765,
+      "sha256": "acba3903ad6a69edf78174e85ae0607f57346c2f534ffdc5311b2bb10f66487e"
+    },
+    {
+      "arquivo": "PENDENCIAS_REAIS.md",
+      "bytes": 869,
+      "sha256": "b5950d65566adf6f588fff6181b8c76b62693a13245ebaafb880adf5ff2ce453"
+    },
+    {
+      "arquivo": "PROXIMA_ACAO.md",
+      "bytes": 506,
+      "sha256": "423a4b4a90c4f6971a361a5153c1fc9a1abc8a3b0bc568e1d4d9b023c4238406"
+    }
+  ]
+}
